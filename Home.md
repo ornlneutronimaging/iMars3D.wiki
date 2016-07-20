@@ -5,10 +5,10 @@ Reconstruction workflow
 * Preprocessing
   * gamma-filtering
   * normalization
-  * tilt correction
   * intensity fluctuation correction
   * cropping
   * smoothing
+  * tilt correction
 * Reconstruction
   * build sinograms
   * find rotation center
