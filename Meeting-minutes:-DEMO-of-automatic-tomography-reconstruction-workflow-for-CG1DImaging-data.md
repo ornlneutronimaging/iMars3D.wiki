@@ -12,6 +12,7 @@ Jiao presented on the features and usage of the prototype of the automatic CT re
 ### Action items
 These action items were derived from feedbacks of the meeting participants:
 
+* Hassina and Louis will try the software prototype and provide feedbacks to improve it 
 * [#52 Force reconstructed file name to be 4 digits](../issues/52)
 * [#53 Combine two tilt calculation algorithms in tilt correction component] (../issues/53)
 * [#54 improve intensity fluctuation correction component] (../issues/54)
