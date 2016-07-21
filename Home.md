@@ -30,8 +30,8 @@ ct.recon()
   make a symbolic link to it in the reconstruction directory. 
   **IMPORTANT**: This speeds up the recon considerably.
 ```
-$ mkdir -p /SNS/local2/USERNAME/turbine
-$ ln -s /SNS/local2/USERNAME/turbine work
+$ mkdir -p /SNSlocal2/USERNAME/turbine
+$ ln -s /SNSlocal2/USERNAME/turbine work
 ```
 * Run the recon script
 ```
