@@ -62,7 +62,8 @@ DF and OB in their own subdirs:
 ct = CT(path,
     CT_subdir=None, CT_identifier=None,
     workdir='work', outdir='out', 
-    parallel_preprocessing=True
+    parallel_preprocessing=True, parallel_nodes=None,
+    clean_on_the_fly=False, vertical_range=None
     )
 ```
 
