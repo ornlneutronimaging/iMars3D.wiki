@@ -8,7 +8,7 @@
 ### Presentation
 Jiao presented [the features and usage of the prototype of the automatic CT reconstruction workflow](./Home/46e3dc3f064b0ebc22e475f1adff0278a02bbbaa)
 
-This concludes [the automatic reconstruction prototype milestone](../milestone/2).
+This concludes [the automatic reconstruction prototype milestone](../milestone/2?closed=1).
 
 ### Action items
 These action items were derived from feedbacks of the meeting participants:
