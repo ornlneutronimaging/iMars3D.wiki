@@ -8,7 +8,9 @@
 $ ssh cg1d-analysis2.ornl.gov
 ```
 * Setup software environment
-
+```
+$ . ~lj7/.use-imars3d
+```
 * Create a directory for the reconstruction, and cd into it
 ```
 $ mkdir -p ~/recon/turbine
@@ -31,6 +33,26 @@ $ ln -s /SNS/local2/USERNAME/turbine work
 * Run the recon script
 ```
 $ python recon.py
+```
+
+## Supported structure of data directory
+
+Flat
+```
+* <root>
+  - *CT*.fits
+  - *DF*.fits
+  - *OB*.fits
+```
+
+DF and OB in their own subdirs:
+```
+* <root>
+  - *CT*.fits
+  + DF/df
+    - *DF*.fits
+  + OB/ob
+    - *OB*.fits
 ```
 
 ## CT object
