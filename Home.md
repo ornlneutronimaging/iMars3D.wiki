@@ -1,5 +1,10 @@
 # iMars3D 3D reconstruction software for neutron imaging
 
+## Features
+* automatic discovery of OB/DF/CT data files if their filenames follow certain convention (details below)
+* perform automatic preprocessing such as normalization, cropping, tilt-correction, rotation-center-calculation
+* perform reconstruction using tomopy+mpi
+* most of the preprocessing steps and reconstruction steps are parallelized
 
 ## Run
 
