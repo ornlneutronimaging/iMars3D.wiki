@@ -25,7 +25,9 @@ ct.recon()
 ```
    Remember to replace PATH with the path to the CT data directory (which contains WB/DF/CT data)
    Save it as "recon.py"
-* Create a "work" directory in the fast disk /SNSlocal2 (for intermediate outputs) in the reconstruction directory
+* Create a "work" directory in the fast disk /SNSlocal2 (for intermediate outputs) and
+  make a symbolic link to it in the reconstruction directory. 
+  **IMPORTANT**: This speeds up the recon considerably.
 ```
 $ mkdir -p /SNS/local2/USERNAME/turbine
 $ ln -s /SNS/local2/USERNAME/turbine work
