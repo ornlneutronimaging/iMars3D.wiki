@@ -33,6 +33,15 @@ $ ln -s /SNS/local2/USERNAME/turbine work
 $ python recon.py
 ```
 
+## CT object
+```
+ct = CT(path,
+    CT_subdir=None, CT_identifier=None,
+    workdir='work', outdir='out', 
+    parallel_preprocessing=True
+    )
+```
+
 ## Workflow
 
 * Preprocessing
