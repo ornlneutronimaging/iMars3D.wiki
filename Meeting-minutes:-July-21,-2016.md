@@ -8,7 +8,7 @@
 * Jiao
 
 ### Presentation
-Jiao presented [the features and usage of the prototype of the automatic CT reconstruction workflow](./Home/46e3dc3f064b0ebc22e475f1adff0278a02bbbaa)
+Jiao presented [the features and usage of the prototype of the automatic CT reconstruction workflow](./Home/46e3dc3f064b0ebc22e475f1adff0278a02bbbaa) using the turbine data as the example.
 
 This concludes [the automatic reconstruction prototype milestone](../milestone/2?closed=1).
 
