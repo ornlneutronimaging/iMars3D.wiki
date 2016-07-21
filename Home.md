@@ -1,6 +1,13 @@
 # iMars3D 3D reconstruction software for neutron imaging
 
+
 ## Run
+
+* Connect to cg1d-analysis2 computer:
+```
+$ ssh cg1d-analysis2.ornl.gov
+```
+* Setup software environment
 
 * Create a directory for the reconstruction, and cd into it
 ```
@@ -11,12 +18,22 @@ $ cd ~/recon/turbine
 ```
 #!/usr/bin/env python
 from imars3d.CT import CT
-ct = CT("path")
+ct = CT("PATH")
 ct.recon()
 ```
-   Remember to replace path with the path to the CT data directory (which contains WB/DF/CT data)
+   Remember to replace PATH with the path to the CT data directory (which contains WB/DF/CT data)
+   Save it as "recon.py"
+* Create a "work" directory in the fast disk /SNSlocal2 (for intermediate outputs) in the reconstruction directory
+```
+$ mkdir -p /SNS/local2/USERNAME/turbine
+$ ln -s /SNS/local2/USERNAME/turbine work
+```
+* Run the recon script
+```
+$ python recon.py
+```
 
-## Reconstruction workflow
+## Workflow
 
 * Preprocessing
   * gamma-filtering
