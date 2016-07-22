@@ -13,7 +13,7 @@ Jiao presented [the features and usage of the prototype of the automatic CT reco
 This concludes [the automatic reconstruction prototype milestone](../milestone/2?closed=1).
 
 ### Action items
-These action items were derived from feedbacks of the meeting participants:
+These action items were derived from feedbacks from the meeting participants:
 
 * Hassina and Louis will try the software prototype and provide feedbacks to improve it 
 * [#52 Force reconstructed file name to be 4 digits](../issues/52)
