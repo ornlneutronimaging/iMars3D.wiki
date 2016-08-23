@@ -43,7 +43,8 @@ $ ln -s /SNSlocal2/USERNAME/turbine work
 $ python recon.py
 ```
 * Inspect the reconstruction results
-* Clean up. If recon is satisfactory, please clean up the work directory to save disk space. **Please be very careful with this command and do not mistakenly delete all your files**
+* Clean up. If recon is satisfactory, please clean up the work directory to save disk space. 
+  **_!!! Please be very careful with this command and do not mistakenly delete all your files !!!_**
 ```
 $ rm -rf work/*
 ```
