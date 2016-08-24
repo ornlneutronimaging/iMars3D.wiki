@@ -74,8 +74,10 @@ ct = CT(path,
     CT_subdir=None, CT_identifier=None,
     workdir='work', outdir='out', 
     parallel_preprocessing=True, parallel_nodes=None,
-    clean_on_the_fly=False, vertical_range=None
+    clean_on_the_fly=False, vertical_range=None,
+    ob_identifier=None, df_identifier=None
     )
+ct.recon(tilt=None, crop_window=None)
 ```
 
 ## Workflow
