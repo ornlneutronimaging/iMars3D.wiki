@@ -12,4 +12,4 @@ $ cp /HFIR/CG1DImaging/shared/notebook-examples/Cu_block.ipynb \
 $ nbopen ~/notebooks/MySample.ipynb
 ```
   A new browser window should show up.
-* Follow the instructions in there.
+* Follow the instructions in the notebook.
