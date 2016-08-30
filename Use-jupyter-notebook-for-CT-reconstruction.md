@@ -9,7 +9,7 @@ $ cp /HFIR/CG1DImaging/shared/notebook-examples/Cu_block.ipynb \
 
 * Open the new notebook by
 ```
-$ nbopen ~/notebooks/MySample.ipynb
+$ /HFIR/CG1DImaging/shared/open-jupyter-notebook ~/notebooks/MySample.ipynb
 ```
   A new browser window should show up.
 * In the browser window for your new notebook, click menu "Kernel" -> "Change kernel" -> "imars3d"
