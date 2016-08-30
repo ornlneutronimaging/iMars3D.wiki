@@ -1,7 +1,7 @@
 Connect to CG1D-analysis2 cluster using thinlinc client or browser. All the following actions happen inside the connected thinlinc or browser window.
 
 * First [start the jupyter notebook](./Tutorial:-Start-jupyter-at-CG1D-analysis2) if you have not done so
-* Then make a copy of the notebook template in the terminal:
+* Then make a copy of the notebook template in the notebooks subdir in your home directory in a terminal:
 ```
 $ cp /HFIR/CG1DImaging/shared/notebook-examples/Cu_block.ipynb \
     ~/notebooks/MySample.ipynb
