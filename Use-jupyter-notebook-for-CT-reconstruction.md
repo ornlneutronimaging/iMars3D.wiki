@@ -1,4 +1,4 @@
-Connect to CG1D-analysis2 cluster using thinlinc client or browser. All the following actions happen inside the connected thinlinc or browser window.
+Connect to CG1D-analysis2 cluster using thinlinc client or browser (https://cg1d-analysis2.ornl.gov). All the following actions happen inside the connected thinlinc or browser window.
 
 * First [start the jupyter notebook](./Tutorial:-Start-jupyter-at-CG1D-analysis2) if you have not done so
 * Then make a copy of the notebook template in the notebooks subdir in your home directory in a terminal:
