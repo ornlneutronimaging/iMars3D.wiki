@@ -24,10 +24,10 @@ All the following steps happen inside the thinlinc window of the SNS analysis cl
 5. Type in the code
   ```
   import sje;
-  sje.setup()
+  sje.setup(instrument='cg1dimaging')
   ```
-  to setup your jupyter notebook environment.
-  ![sje-setup-run](https://cloud.githubusercontent.com/assets/1796155/19162495/1a3958ce-8bc6-11e6-81da-445da1da3c8f.png)
+  and hit **shift-Enter** to setup your jupyter notebook environment.
+  ![setup-cg1dimaging](https://cloud.githubusercontent.com/assets/1796155/19767612/a7951c74-9c21-11e6-8501-9d7d157e090e.png)
 6. Close this notebook
   ![close-nb-for-sje-setup](https://cloud.githubusercontent.com/assets/1796155/19162489/1a2dda94-8bc6-11e6-85cc-f6d8ade78925.png)
 7. It is done! Your SNS jupyter environment was set up. You are ready to move on to the next step. Use the jupyter notebooks for your data analysis.
