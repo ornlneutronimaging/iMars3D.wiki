@@ -6,15 +6,26 @@ This tutorial explains how to use SNS jupyter notebook site to perform CT recons
 
 First follow 
 [this tutorial](./Tutorial:-Open-SNS-jupyter-site)
-to open the SNS jupyter site
+to open the SNS jupyter site, and your browser window will look like this:
 
 ![browser](https://cloud.githubusercontent.com/assets/1796155/19820410/37a8dc8c-9d27-11e6-8f21-0fe7cb7d6729.png)
 
+Then click to open the folder "notebooks":
+![contents of notebooks folder](https://cloud.githubusercontent.com/assets/1796155/19820734/a509bb4c-9d28-11e6-9dfb-79f2ab2852f5.png)
 
-* Open the new notebook by
-```
-$ /HFIR/CG1DImaging/shared/open-jupyter-notebook ~/notebooks/MySample.ipynb
-```
-  A new browser window should show up.
-* In the browser window for your new notebook, click menu "Kernel" -> "Change kernel" -> "imars3d"
-* Follow the instructions in the notebook.
+Then click to open the folder "CG1DImaging":
+![contents of cg1dimaging folder](https://cloud.githubusercontent.com/assets/1796155/19820735/a50cdfde-9d28-11e6-8c5d-85a2498498a9.png)
+
+Then click to open the notebook "Crack.ipynb"
+![crack-nb-opened](https://cloud.githubusercontent.com/assets/1796155/19820733/a50910de-9d28-11e6-83a2-958954b8814a.png)
+
+Click menu "File->Make a copy" to make a copy of this notebook
+![crack-make-a-copy2](https://cloud.githubusercontent.com/assets/1796155/19821037/496860fc-9d2a-11e6-8a5a-37aa9bf6c097.png)
+
+Click the title of the new notebook "Crack-Copy1" to the name of your sample
+![crack-copy-change-title2](https://cloud.githubusercontent.com/assets/1796155/19821238/5434d6b8-9d2b-11e6-8a49-0fb21b647a04.png)
+
+![crack-copy1-change-title-my-sample](https://cloud.githubusercontent.com/assets/1796155/19821332/bf4c9ba2-9d2b-11e6-80e3-96667d23edeb.png)
+
+
+Now follow the instructions in the new notebook.
