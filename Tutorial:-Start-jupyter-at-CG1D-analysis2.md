@@ -1,3 +1,7 @@
+---
+This tutorial is obsolete. Please refer to [the new tutorial](./Tutorial:-Use-jupyter.sns.gov-for-the-first-time-(Setup))
+---
+
 Connect to CG1D-analysis2 cluster using thinlinc client or browser. All the following actions happen inside the connected thinlinc or browser window.
 
 * First open a browser window:
