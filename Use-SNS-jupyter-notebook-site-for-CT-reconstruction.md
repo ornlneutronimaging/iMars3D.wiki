@@ -1,9 +1,11 @@
 
 This tutorial explains how to use SNS jupyter notebook site to perform CT reconstruction.
 
-First follow 
-[this tutorial](./Tutorial:-Open-SNS-jupyter-site)
-to open the SNS jupyter site, and your browser window will look like this:
+For the first time users of SNS jupyter environment, please first [setup](./Tutorial:-Use-jupyter.sns.gov-for-the-first-time-(Setup)).
+
+If you have not done so, please
+[open the SNS jupyter site](./Tutorial:-Open-SNS-jupyter-site)
+and your browser window will look like this:
 
 ![browser](https://cloud.githubusercontent.com/assets/1796155/19820410/37a8dc8c-9d27-11e6-8f21-0fe7cb7d6729.png)
 
