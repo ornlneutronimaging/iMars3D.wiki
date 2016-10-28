@@ -1,6 +1,3 @@
----
-Under construction
----
 
 This tutorial explains how to use SNS jupyter notebook site to perform CT reconstruction.
 
