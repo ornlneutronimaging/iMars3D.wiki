@@ -1,5 +1,8 @@
 # iMars3D 3D reconstruction software for neutron imaging
 
+## Tutorial
+https://github.com/ornlneutronimaging/iMars3D/wiki/Use-SNS-jupyter-notebook-site-for-CT-reconstruction
+
 ## Features
 * automatic discovery of OB/DF/CT data files if their filenames follow certain convention (details below)
 * perform automatic preprocessing such as normalization, cropping, tilt-correction, rotation-center-calculation
