@@ -15,7 +15,7 @@ Then click to open the folder "notebooks":
 Then click to open the folder "CG1DImaging":
 ![contents of cg1dimaging folder](https://cloud.githubusercontent.com/assets/1796155/19820735/a50cdfde-9d28-11e6-8c5d-85a2498498a9.png)
 
-Then click to open the notebook "Crack.ipynb"
+Then click to open the notebook "TomoRecon-Crack.ipynb"
 ![crack-nb-opened](https://cloud.githubusercontent.com/assets/1796155/19820733/a50910de-9d28-11e6-83a2-958954b8814a.png)
 
 Click menu "File->Make a copy" to make a copy of this notebook
