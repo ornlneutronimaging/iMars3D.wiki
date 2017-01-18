@@ -13,7 +13,7 @@ Then click to open the folder "notebooks":
 ![contents of notebooks folder](https://cloud.githubusercontent.com/assets/1796155/19820734/a509bb4c-9d28-11e6-9dfb-79f2ab2852f5.png)
 
 Then click to open the folder "CG1DImaging":
-![contents of cg1dimaging folder](https://cloud.githubusercontent.com/assets/1796155/19820735/a50cdfde-9d28-11e6-8c5d-85a2498498a9.png)
+![cg1dimaging-folder](https://cloud.githubusercontent.com/assets/1796155/22082692/bc8db36e-dd96-11e6-933b-cc4d893ee1f2.png)
 
 Then click to open the notebook "TomoRecon-Crack.ipynb"
 ![crack-nb-opened](https://cloud.githubusercontent.com/assets/1796155/19820733/a50910de-9d28-11e6-83a2-958954b8814a.png)
