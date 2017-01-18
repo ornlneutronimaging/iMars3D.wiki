@@ -21,7 +21,7 @@ Then click to open the notebook "TomoRecon-Crack.ipynb"
 Click menu "File->Make a copy" to make a copy of this notebook
 ![crack-make-a-copy2](https://cloud.githubusercontent.com/assets/1796155/19821037/496860fc-9d2a-11e6-8a5a-37aa9bf6c097.png)
 
-Click the title of the new notebook "Crack-Copy1" to the name of your sample
+Click the title of the new notebook "Crack-Copy1" to change the title to something more meaningful, maybe the name of your sample
 ![crack-copy-change-title2](https://cloud.githubusercontent.com/assets/1796155/19821238/5434d6b8-9d2b-11e6-8a49-0fb21b647a04.png)
 
 ![crack-copy1-change-title-my-sample](https://cloud.githubusercontent.com/assets/1796155/19821332/bf4c9ba2-9d2b-11e6-80e3-96667d23edeb.png)
