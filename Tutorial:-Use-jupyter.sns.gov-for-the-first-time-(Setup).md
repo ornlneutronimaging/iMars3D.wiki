@@ -17,17 +17,21 @@ All the following steps happen inside the thinlinc window of the SNS analysis cl
   ![open-browser](https://cloud.githubusercontent.com/assets/1796155/19162492/1a33ae56-8bc6-11e6-932b-2be341adc597.png)
 2. Browse to https://jupyter.sns.gov and log in
   ![jupyter-login](https://cloud.githubusercontent.com/assets/1796155/19162487/1a2d20d6-8bc6-11e6-8b40-097893dc69cd.png)
-3. You are now presented the jupyter view of your home directory at analysis cluster as shown below. Click "New" and then select the "SNS jupyter environment" kernel to create a new notebook. 
-  ![new-sje-nb-for-setup](https://cloud.githubusercontent.com/assets/1796155/19162490/1a310016-8bc6-11e6-8007-ddd8350a4a45.png)
-4. You are now presented with a new, empty notebook
-  ![sje-setup-empty-nb](https://cloud.githubusercontent.com/assets/1796155/19162494/1a35bd54-8bc6-11e6-8301-b84de39fdaa8.png)
-5. Type in the code
-  ```
-  import sje;
-  sje.setup(instrument='cg1dimaging')
-  ```
-  and hit **shift-Enter** to setup your jupyter notebook environment.
-  ![setup-cg1dimaging](https://cloud.githubusercontent.com/assets/1796155/19767612/a7951c74-9c21-11e6-8501-9d7d157e090e.png)
-6. Close this notebook
+3. You are now presented the jupyter view of your home directory at analysis cluster as shown below. Click "notebooks" to open the "notebooks" directory. 
+  ![browser](https://cloud.githubusercontent.com/assets/1796155/19820410/37a8dc8c-9d27-11e6-8f21-0fe7cb7d6729.png)
+4. You are now in directory "notebooks". Click "CG1DImaging"
+  ![contents of notebooks folder](https://cloud.githubusercontent.com/assets/1796155/19820734/a509bb4c-9d28-11e6-9dfb-79f2ab2852f5.png)
+5. You are now in directory "CG1DImaging". Click "Welcome.ipynb"
+  ![cg1dimaging-folder](https://cloud.githubusercontent.com/assets/1796155/22082692/bc8db36e-dd96-11e6-933b-cc4d893ee1f2.png)
+6. In the "Welcome" notebook, click the cell that says
+
+```
+import sje
+sje.setup(instrument="CG1DImaging")
+```
+
+  and type "shift-Enter" to execute it
+  ![cg1dimaging-welcome](https://cloud.githubusercontent.com/assets/1796155/22084159/f34b697c-dd9c-11e6-9c07-461912c01d1a.png)
+7. Close this notebook
   ![close-nb-for-sje-setup](https://cloud.githubusercontent.com/assets/1796155/19162489/1a2dda94-8bc6-11e6-85cc-f6d8ade78925.png)
-7. It is done! Your SNS jupyter environment was set up. You are ready to move on to the next step. Use the jupyter notebooks for your data analysis.
+8. It is done! Your SNS jupyter environment was set up. You are ready to move on to the next step. Use the jupyter notebooks for your data analysis.
