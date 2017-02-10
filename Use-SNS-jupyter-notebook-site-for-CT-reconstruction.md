@@ -3,7 +3,7 @@ This tutorial explains how to use SNS jupyter notebook site to perform CT recons
 
 For the first time users of SNS jupyter environment, please first [setup](./Tutorial:-Use-jupyter.sns.gov-for-the-first-time-(Setup)).
 
-The following steps are shown in [this demo video](https://www.youtube.com/watch?v=t7B37NUJrJg).
+**The following steps are shown in [this demo video](https://www.youtube.com/watch?v=t7B37NUJrJg).**
 
 If you have not done so, please
 [open the SNS jupyter site](./Tutorial:-Open-SNS-jupyter-site)
