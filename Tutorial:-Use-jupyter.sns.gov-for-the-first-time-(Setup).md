@@ -1,5 +1,7 @@
 This page explains how to set up your jupyter notebook environment at SNS. This only has to be done for once.
 
+[Watch the tutorial video](https://www.youtube.com/watch?v=V-IA1_vF-90)
+
 ## Connect to SNS analysis cluster using thinlinc
 
 SNS jupyter service is now only available from inside the SNS analysis cluseter. So the first step is
