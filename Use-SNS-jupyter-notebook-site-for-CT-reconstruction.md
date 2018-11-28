@@ -2,7 +2,7 @@ This tutorial explains how to use SNS jupyter notebook site to perform CT recons
 
 **Tutorial videos:**
 * [First time setup](https://www.youtube.com/watch?v=V-IA1_vF-90)
-* [Basic reconstruction](https://www.youtube.com/watch?v=ShzSIAx0ut0)
+* [Basic reconstruction](https://www.youtube.com/watch?v=dtf-sCxUK-c)
 * [Basic Visualization using ImageJ](https://www.youtube.com/watch?v=EasXpw8Ad4s)
 
 ***
